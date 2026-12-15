@@ -1,0 +1,7 @@
+Ejemplo ficticio de guion (la estructura que espera tools/alinear.py).
+Cada palabra del guion manda: el subtítulo y cue("palabra") usan este texto,
+no lo que el transcriptor oyó.
+
+¿Y si la luna no fuera lo que creemos? Hay quienes dicen que es hueca por
+dentro. La versión oficial dice otra cosa. ¿Usted qué cree? Cuénteme en los
+comentarios.
