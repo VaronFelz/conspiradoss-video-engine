@@ -1,0 +1,10 @@
+node_modules/
+public/
+medios/
+salida/
+revision/
+*.mp4
+*.mp3
+*.wav
+*.woff2
+.DS_Store
