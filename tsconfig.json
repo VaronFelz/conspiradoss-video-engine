@@ -1,0 +1,1 @@
+{"compilerOptions":{"baseUrl":".","esModuleInterop":true,"forceConsistentCasingInFileNames":true,"jsx":"react-jsx","module":"ESNext","moduleResolution":"bundler","paths":{"@motor":["src/engine/api.ts"],"@video":["src/scenes/reptilianos/video.tsx"]},"skipLibCheck":true,"strict":true,"target":"ES2022"},"include":["src"]}
